@@ -1,0 +1,535 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Products.master.cs" Inherits="IDFWebSite.Products" %>
+
+<!DOCTYPE html>
+
+<html class="no-js" lang="en-US">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="Themes/Images/FavIcon.png" />
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  
+    <style>
+        .edgeLoad-EDGE-119381469 { visibility:hidden; }
+    </style>
+	
+	<title>
+            <asp:ContentPlaceHolder ID="Title" runat="server">
+            </asp:ContentPlaceHolder>
+	</title>
+	<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 .07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+.ServiceDetail{
+
+    /*list-style:circle outside url('Images/BuletPoint.png');*/
+    list-style:none;
+    vertical-align: middle;
+    text-align: left;
+    padding-left: 0px;
+    padding-right: 0px;
+    margin-left: 4%;
+    padding-top: 0px;
+}
+
+ul.no_bullet {
+list-style-type: none;
+padding: 0;
+margin: 0;
+}
+
+li.IDFBullet {
+	background: url('Images/BuletPoint.png') no-repeat left top;
+	padding-left: 20px;
+	padding-top: 0px;
+	margin-left: 7%;
+	text-align: left;
+	padding-right: 7%;
+}
+</style>
+<link rel='stylesheet' id='dashicons-css'  href='css/dashicons.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='wp-jquery-ui-dialog-css'  href='css/jquery-ui-dialog.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='contact-form-7-css'  href='css/styles.css' type='text/css' media='all' />
+<link rel='stylesheet' id='essential-grid-plugin-settings-css'  href='css/settings.css' type='text/css' media='all' />
+<link rel='stylesheet' id='tp-open-sans-css'  href='css/OpenSans.css' type='text/css' media='all' />
+<link rel='stylesheet' id='tp-raleway-css'  href='css/Raleway.css' type='text/css' media='all' />
+    <link rel='stylesheet' id='tp-droid-serif-css' href='css/DroidSeri.css' type='text/css' media='all' />
+<link rel='stylesheet' id='rs-plugin-settings-css'  href='css/setting.css' type='text/css' media='all' />
+<style id='rs-plugin-settings-inline-css' type='text/css'>
+.tp-caption a{color:#ff7302;text-shadow:none;-webkit-transition:all 0.2s ease-out;-moz-transition:all 0.2s ease-out;-o-transition:all 0.2s ease-out;-ms-transition:all 0.2s ease-out}.tp-caption a:hover{color:#ffa902}
+</style>
+<link rel='stylesheet' id='wd-fonts-body-css'  href='//fonts.googleapis.com/css?family=Open+Sans%3A%26subset%3Dlatin&#038;ver=1.0.0' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-fonts-header-css'  href='//fonts.googleapis.com/css?family=Montserrat%3A700%26subset%3Dlatin&#038;ver=1.0.0' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-fonts-navigation-css'  href='//fonts.googleapis.com/css?family=Montserrat%3A400%26subset%3Dlatin&#038;ver=1.0.0' type='text/css' media='all' />
+
+    <link rel='stylesheet' id='Owl-carousel-css' href="css/owl.carousel.css" type='text/css' media='all'/>
+    <link rel='stylesheet' id='Owl-carousel-theme-css' href="css/owl.theme.css"  type='text/css' media='all'/>
+    <link rel='stylesheet' id='Owl-carousel-animation-css' href="css/animate.css"  type='text/css' media='all'/>
+    <link rel='stylesheet' id='swiper-css' href="css/swiper.min.css"  type='text/css' media='all'/>
+    <link rel='stylesheet' id='font-awesome-css' href="css/font-awesome.min.css" type='text/css' media='all'/>
+    <link rel='stylesheet' id='style-css' href="css/StyleSheet.css?ver=4.9.7" type='text/css' media='all'/>
+    <link rel='stylesheet' id='woocommerce-css' href="css/woocommerce-layout.css"  type='text/css' media='all'/>
+    <link rel='stylesheet' id='petroleum_style-css'  href='http://themes.webdevia.com/petroleum-gas/wp-content/themes/petroleum/stylesheets/app.css?ver=4.9.7' type='text/css' media='all' />
+<%--    <link href="css/apps.css" rel="stylesheet" />--%>
+    <link href="css/tables.css" rel="stylesheet" />
+    
+    <link rel="stylesheet" type="text/css" href="css/wstyle.css" />
+	<script type="text/javascript" src="js/jquery.js"></script>
+
+<%--    <link rel='stylesheet' href="css/woocommerce-smallscreen.css" type='text/css' media='all'/>--%>
+
+<style id='custom-style-inline-css' type='text/css'>
+
+			.single-post .wd-title-bar {
+				background:url(Images/titlebar-bg.jpg) no-repeat #6DD676;
+				background-size:cover;
+			}
+		body ,body p {
+    	font-family :'Open Sans';
+    	font-weight :;
+    }h1, h2, h3, h4, h5, h6, .menu-list a {
+    	font-family :'Montserrat';
+    	font-weight :700;
+    }.top-bar-section ul li > a {
+				font-family : 'Montserrat';
+			}.top-bar-section ul li > a {
+				font-weight : 400;
+			}.top-bar-section ul li > a {
+				text-transform : uppercase;
+			}h1, h2, h3, h4, h5, h6, .menu-list a {
+				text-transform : none;
+			}body ,body p {
+				text-transform : none;
+			}
+					.primary-color,#filters li:hover,#filters li:first-child, #filters li:focus, #filters li:active,
+					.wd-section-blog-services.style-3 .wd-blog-post h4:after,
+					.box-icon img, .box-icon i,
+					button:hover, button:focus, .button:hover, .button:focus,
+					button, .button,
+					.wd-latest-news .wd-image-date span strong,
+					.wd-section-blog.style2 h4:after,
+					.pricing-table.featured .title,
+					.accordion .accordion-navigation > a, .accordion dd > a,
+					.searchform #searchsubmit,.wd-pagination span,.blog-page .quote-format blockquote,
+					.woocommerce .widget_price_filter .ui-slider .ui-slider-range,
+					.woocommerce-page .widget_price_filter .ui-slider .ui-slider-range,
+					.products .product .button,
+					.woocommerce #content input.button.alt, .woocommerce #respond input#submit.alt, .woocommerce a.button.alt,
+					.woocommerce button.button.alt, .woocommerce input.button.alt, .woocommerce-page #content input.button.alt,
+					.woocommerce-page #respond input#submit.alt, .woocommerce-page a.button.alt,
+					.woocommerce-page button.button.alt, .woocommerce-page input.button.alt,
+					.woocommerce #content input.button:hover, .woocommerce #respond input#submit:hover, 
+					.woocommerce a.button:hover, .woocommerce button.button:hover, 
+					.woocommerce input.button:hover, .woocommerce-page #content input.button:hover, 
+					.woocommerce-page #respond input#submit:hover, .woocommerce-page a.button:hover,
+					.woocommerce-page button.button:hover, .woocommerce-page input.button:hover,
+					.woocommerce span.onsale, .woocommerce-page span.onsale,
+					.woocommerce-page button.button, .widget_product_search #searchsubmit, .widget_product_search #searchsubmit:hover,
+					.woocommerce #respond input#submit, .woocommerce a.button, .woocommerce button.button, .woocommerce input.button, *
+					.custom-pagination a:hover, .custom-pagination span.current, .wd-title-section_l h2::after, .wd-title-section_c h2::after,
+					.hvr-underline-from-center::before, .wd-latest-news .wd-title-element::after
+					{
+						background:rgba(255,210,0,1);
+					}
+	
+	.wd-section-blog-services.style-3 .wd-blog-post .shape {
+		stroke: rgba(255,210,0,1)
+	}
+	
+			
+			.blog-page .read-more-link,
+			#wp-calendar a,.wd-testimonail blockquote cite,
+			.list-icon li:before, a:hover, a:focus, a
+			{
+				color:rgba(255,210,0,1);
+			}
+	
+	
+		.hvr-underline-from-center:before,
+		.hvr-outline-in:before
+			{
+				border-color:rgba(72,73,57,1);
+			}
+	.page-id-4 .wd-title-bar,
+.page-id-883 .wd-title-bar,
+.page-id-821 .wd-title-bar {
+ display:none;
+}
+
+.wd-benefits .box-description h3,
+.wd-benefits .box-description p,
+.wd-text-icon-rtl .box-description h3,
+.wd-text-icon-rtl .box-description p {
+    color: #fff;
+    text-transform: none;
+}
+
+.wd-footer, .wd-copyright {
+    /*background: rgb(44, 44, 44) url(Images/bg4-3.jpg) no-repeat ;*/
+    background: rgb(44, 44, 44)
+    /*background-size: cover;*/
+    background-position: bottom;
+}
+.wd-section-contact .wd-form .form-content,
+.wd-section-contact .wd-form {
+    background: #6AA70A;
+}
+.page-id-1061 .wd-menu3-header, .page-id-1061 .wd-footer {
+display : none;
+}
+.page-id-1061 .vc_single_image-img {
+    box-shadow: 0 0 30px 0 rgba(0, 0, 0, 0.2);
+    transition: all 0.5s ease 0s;
+}
+.page-id-1061 .vc_single_image-img:hover {
+    box-shadow: 0 0 40px 0 rgba(0, 0, 0, 0.3);
+    transform: scale(1.02);
+}
+.moved-bulb {
+position : relative;
+z-index : 100;
+}
+
+/*_______________ Petromeum ____________*/
+.wd-section-blog-services .wd-blog-post {
+    border: none;
+}
+.wd-section-blog-services.style-3 .wd-blog-post &gt; div {
+    width: 200px;
+    height: 200px;
+}
+</style>
+<link rel='stylesheet' id='js_composer_front-css'  href='css/js_composer.min.css' type='text/css' media='all' />
+    <script src="js/jquery1.12.4.js"></script>
+    <script src="js/jquery-migrate.min.1.4.1.js"></script>
+    <script src="js/lightbox.2.0.9.js"></script>
+    <script src="js/jquery.themepunch.tools.min.js"></script>
+    <script src="js/jquery.themepunch.essential.min.2.0.9.js"></script>
+    <script src="js/jquery.themepunch.revolution.min.5.1.5.js"></script>
+    <script src="js/plugins.4.9.7.js"></script>
+    <script src="js/scripts.4.9.7.js"></script>
+    <script src="js/script-shortcodes.4.9.7.js"></script>
+<meta name="generator" content="International Drilling Fluids" />
+
+				<style type="text/css">.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style>
+		<meta name="generator" content="Powered by Visual Composer - drag and drop page builder for WordPress."/>
+<!--[if lte IE 9]><link rel="stylesheet" type="text/css" href="css/vc_lte_ie9.min.css" media="screen"><![endif]-->
+<!--[if IE  8]><link rel="stylesheet" type="text/css" href="/css/vc-ie8.min.css" media="screen"><![endif]-->
+<meta name="generator" content="International Drilling Fluids" />
+<link rel="icon" href="Themes/Images/FavIcon.png" sizes="32x32" />
+<link rel="icon" href="Themes/Images/FavIcon.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="Themes/Images/FavIcon.png" />
+<meta name="msapplication-TileImage" content="Themes/Images/FavIcon.png" />
+<style type="text/css" data-type="vc_shortcodes-custom-css">
+    .vc_custom_1449156425720{margin-top: 64px !important;}
+    .vc_custom_1449156415016{margin-bottom: 50px !important;}
+
+</style>
+<noscript>
+<style type="text/css"> .wpb_animate_when_almost_visible { opacity: 1; }</style></noscript>
+</head>
+<%--<body class="page-template-default page page-id-780 wpb-js-composer js-comp-ver-4.11.2.1 vc_responsive">--%>
+<body>
+<!--.l-header region -->
+
+<header class='l-header creative-layout'>
+	<div class="top-bar-container contain-to-grid sticky ">
+		<nav class="top-bar" data-topbar="">
+			<ul class="title-area">
+				<li class="name">
+					<h1>
+						<a title="International Drilling Fluids" rel="home" href="http://www.idfluids.com" style="padding-top: 10px;">
+						<img class="logo" alt="logo" src="Themes/Images/logo25.png"/>
+						<img class="logo-sticky" alt="logo" src="Themes/Images/logo19.png"/>
+						</a>
+					</h1>
+				</li>
+				<li class="toggle-topbar menu-icon">
+					<a href="#"><span>Menu</span></a>
+				</li>
+			</ul>
+			<section class="creative top-bar-section right">
+				<div class="menu-home-menu-container"><ul id="menu-home-menu" class="menu">
+			    <li id="menu-item-902" class=" color-2">
+			        <a href="http://www.idfluids.com/" class="has-icon" >Home</a>
+                </li>
+    			<li id="menu-item-656" class="has-dropdown not-click  color-5">
+        			<a href="#" class="has-icon" >Overview</a>
+                    <ul class="sub-menu dropdown ">
+        			    <li id="menu-item-01" class=" color-5">
+        			    <a href="/HowWeAre.aspx" class="has-icon" >Who are we</a>
+                        </li>
+        			    <li id="menu-item-02" class=" color-5">
+        			    <a href="/WhatWeDo.aspx" class="has-icon" >What we do</a>
+                        </li>
+                    </ul>
+                </li>
+    			<li id="menu-item-600" class="has-dropdown not-click  color-5">
+    			<a href="#" class="has-icon" >Services</a>
+        		<ul class="sub-menu dropdown ">
+        			<li id="menu-item-12" class=" color-5">
+        			<a href="/Engineeringprogramming.aspx" class="has-icon" >Drilling Fluids Engineering & Services</a>
+                    </li>
+        			<li id="menu-item-718" class=" color-5">
+        			<a href="/DrillinfluidsReservoirFluids.aspx" class="has-icon" >Drill-in-Fluids & Reservoir Fluids</a>
+                    </li>
+        			<li id="menu-item-719" class=" color-5">
+        			<a href="/PackerFluidsDesign.aspx" class="has-icon" >Completion & Packer Fluids Design</a>
+                    </li>
+        			<li id="menu-item-720" class=" color-5">
+        			<a href="/WellCleanup.aspx" class="has-icon" >Well Clean Up Services</a>
+                    </li>
+        			<li id="menu-item-721" class=" color-5">
+        			<a href="/PerformanceMonitoring.aspx" class="has-icon" >Engineering & Performance Monitoring</a>
+                    </li>
+        			<li id="menu-item-722" class=" color-5">
+        			<a href="/SolidControl.aspx" class="has-icon" >Solids Control</a>
+                    </li>
+        			<li id="menu-item-723" class=" color-5">
+        			<a href="/WasteManagement.aspx" class="has-icon" >Waste Management</a>
+                    </li>
+                </ul>
+                </li>
+    			<li id="menu-item-700" class="has-dropdown not-click wd_mega-menu color-4">
+        			<a href="#" class="has-icon" >Products</a>
+            		<ul class="sub-menu dropdown ">
+            			<li id="menu-item-806" class="has-dropdown not-click  color-4">
+            			<a href="/ProductOverview.aspx" class="has-icon" >Products Overview</a>
+                		<ul class="sub-menu dropdown ">
+                			<li id="menu-item-745" class=" color-4">
+                			<a href="/DrillingFluidsCommodity.aspx" class="has-icon" >Drilling Fluids Commodities</a>
+                            </li>
+                			<li id="menu-item-746" class=" color-4">
+                			<a href="/DrillingFluidsSpecialitychemicals.aspx" class="has-icon" >Drilling Fluids Speciality chemicals</a>
+                            </li>
+                			<li id="menu-item-747" class=" color-4">
+                			<a href="/CompletionWorkoverFluids.aspx" class="has-icon" >Completion and workover fluids</a>
+                            </li>
+                			<li id="menu-item-748" class=" color-4">
+                			<a href="/ProductionProccessingChemicals.aspx" class="has-icon" >Production and Processing Chemicals</a>
+                            </li>
+                			<li id="menu-item-749" class=" color-4">
+                			<a href="/WaterTreatment.aspx" class="has-icon" >Water Treatment Chemicals</a>
+                            </li>
+                			<li id="menu-item-750" class=" color-4">
+                			<a href="/Stimulation.aspx" class="has-icon" >Stimulation Additives</a>
+                            </li>
+                        </ul>
+                        </li>
+            			<li id="menu-item-807" class="has-dropdown not-click  color-4">
+            			<a href="#" class="has-icon" >Fluids Systems</a>
+                		<ul class="sub-menu dropdown ">
+                			<li id="menu-item-811" class=" color-4">
+                			<a href="/FluidSystemCriteria.aspx" class="has-icon" >Fluid System Criteria</a>
+                            </li>
+                			<li id="menu-item-812" class=" color-4">
+                			<a href="/FluidSystemImprovement.aspx" class="has-icon" >Fluid System Improvement</a>
+                            </li>
+                			<li id="menu-item-813" class=" color-4">
+                			<a href="/HighPerformanceDrillingFluid.aspx" class="has-icon" >High Performance Drilling Fluid</a>
+                            </li>
+                			<li id="menu-item-814" class=" color-4">
+                			<a href="/HighTechDrillingFluid.aspx" class="has-icon" >High Tech Drilling Fluid</a>
+                            </li>
+                			<li id="menu-item-815" class=" color-4">
+                			<a href="/ReservoirDrill-inFluid.aspx" class="has-icon" >Reservoir and Drill-in Fluid</a>
+                            </li>
+                        </ul>
+                        </li>
+            			<li id="menu-item-808" class="has-dropdown not-click  color-4">
+            			<a href="#" class="has-icon" ></a>
+                		<ul class="sub-menu dropdown ">
+                        </ul>
+                        </li>
+                    </ul>
+                </li>
+    			<li id="menu-item-711" class="color-7">
+    			<a href="/Training.aspx" class="has-icon" >Training</a>
+                </li>
+    			<li id="menu-item-712" class="color-7">
+    			<a href="/RD.aspx" class="has-icon" >R&amp;D</a>
+                </li>
+    			<li id="menu-item-13" class=" color-7">
+    			<a href="/Policies.aspx" class="has-icon" >Policies</a>
+                </li>
+    			<li id="menu-item-14" class=" color-7">
+    			<a href="#IDFContact" class="has-icon" >Contact</a>
+                </li>
+                </ul>
+			</div>			
+	    </section>
+		</nav>
+
+	</div>
+
+</header>
+
+
+	<section class="wd-title-bar">
+		<div class="row">
+			<div class="large-12 columns p-t-70 text-left">
+				<h2 id="page-title" class="title">
+                    <asp:ContentPlaceHolder ID="PageDescription" runat="server">
+                    </asp:ContentPlaceHolder>
+				</h2>
+			</div>
+		</div>
+	</section>
+
+
+  <!-- content  -->
+
+        <asp:ContentPlaceHolder ID="Content" runat="server">
+        </asp:ContentPlaceHolder>
+
+
+
+
+	<!-- /content  -->
+
+		
+
+	
+
+<!--.footer-columns -->
+<section class="wd-footer" id="IDFContact">
+	<div class="row animation-parent" data-animation-delay="180">
+  	    <ul class="block large-4 medium-4 columns animated" data-animated="fadeInRight">
+  		    <li>			
+                <div class="textwidget">
+                    <div class="widget-logo">
+					    <img alt="logo" src="Themes/Images/logo19.png" />
+<%--					    <p>A GROUP OF PASSIONATE ENGINEERS AND ENTERPRENEURS TOOK THE CHALLENGE TO REVIVE THIS FAMOUS NAME AND REPRESENT ALL THAT IT ONCE STOOD FOR AND MORE.</p>--%>
+				    </div>
+                </div>
+		    </li>
+  		</ul>
+	    <ul class="block large-4 medium-4 columns animated" data-animated="fadeInRight">
+	        <li>
+                <h2 class="block-title">Get in Touch</h2>			
+                <div class="textwidget">
+                    <section class="widget-info">
+					<ul>
+						<li>
+							<span><span>Phone:</span> +44 (0)207 408 7700</span>
+						</li>
+						<li>
+							<span><span>Fax:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> +44 (0)207 408 7759</span>
+						</li>
+						<li>
+							<span><span>Email:</span> <a href="mailto:info@idfluids.com"><span>info@idfluids.com</span></a></span>
+						</li>
+						<li>
+							<span><span>Address:</span>Level 5, Berkeley Square House, Berkeley Square, London W1J 6BY</span>
+						</li>
+					</ul>
+				    </section>
+                </div>
+		    </li>
+	    </ul>
+	    <ul class="block large-4 medium-4 columns animated" data-animated="fadeInRight">
+	        <li>
+                <h2 class="block-title">Newsletter</h2>			
+                <div class="textwidget">
+                    <div class="wd-newsletter">
+					    Sign up your newsletter
+					    <div>
+						    <input type="text" class="email-adress" placeholder="EMAIL ADRESS" size="20" value="" name="email-adress">
+						    <input type="submit" class="newslettersubmit" value="GO">
+					    </div>
+				    </div>
+                </div>
+		    </li>
+	    </ul>
+	</div>
+</section>
+
+<!--/.footer-columns-->
+<!--.l-footer-->
+<footer class="wd-copyright">
+	<div class="row">
+		<div class="large-12 columns">
+			<div class="copyright-menu">
+                <ul id="menu-footer-menu" class="menu">
+                    <li id="menu-item-966" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-883 current_page_item menu-item-966">
+                        <a href="http://www.idfluids.com/">Home</a></li>
+                    <li id="menu-item-967" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-967">
+                        <a href="http://www.idfluids.com/WhatWeDo.aspx">Overview</a></li>
+                    <li id="menu-item-968" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-968">
+                        <a href="http://www.idfluids.com/ProductOverview.aspx">Products</a></li>
+                    <li id="menu-item-969" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-969">
+                        <a href="http://www.idfluids.com/Policies.aspx">Policies</a></li>
+                </ul>
+			</div>	
+		</div>
+		<div class="copyright large-12 columns">
+		    <p>
+				© 2018 International Drilling Fluids Co. All rights reserved.
+			</p>
+		</div>
+	</div>
+</footer>
+
+<!--/.footer-->
+<!--/.page -->
+
+<script data-cfasync="false" src="js/email-decode.min.js"></script>
+    
+<script type="text/javascript">
+	jQuery(document).foundation();
+	jQuery('.animated').each(function (i, obj)
+	{
+	    var anim_class = jQuery(this.element).data('animated');
+		if(!jQuery(this).hasClass(anim_class)){
+			jQuery('.animated').css('opacity', 0);
+		}
+	});
+</script>
+
+		
+<script type='text/javascript' src='js/core.min.1.11.4.js'></script>
+<script type='text/javascript' src='js/widget.min.1.11.4.js'></script>
+<script type='text/javascript' src='js/mouse.min.1.11.4.js'></script>
+<script type='text/javascript' src='js/resizable.min.1.11.4.js'></script>
+<script type='text/javascript' src='js/draggable.min.1.11.4.js'></script>
+<script type='text/javascript' src='js/button.min.1.11.4.js'></script>
+<script type='text/javascript' src='js/position.min.1.11.4.js'></script>
+<script type='text/javascript' src='js/dialog.min.1.11.4.js'></script>
+<script type='text/javascript' src='js/slider.min.1.11.4.js'></script>
+<script type='text/javascript' src='js/wpdialog.min.4.9.7.js'></script>
+<script type='text/javascript' src='js/jquery.form.min.3.51.0.js'></script>
+
+
+<script type='text/javascript'>
+    /* <![CDATA[ */
+    var _wpcf7 = {"loaderUrl":"Images\/ajax-loader.gif","recaptchaEmpty":"Please verify that you are not a robot.","sending":"Sending ..."};
+/* ]]> */
+</script>
+
+<script type='text/javascript' src='js/scripts.4.3.1.js'></script>
+<script type='text/javascript' src='js/jquery.blockUI.min.js'></script>
+
+<script type='text/javascript' src='js/cart-fragments.min.js'></script>
+<script type='text/javascript' src='https://maps.googleapis.com/maps/api/js?v=3.exp&#038;ver=3'></script>
+<script type='text/javascript' src='js/wp-embed.min.4.9.7.js'></script>
+<script type='text/javascript' src='js/js_composer_front.min.4.11.2.1.js'></script>
+<script type='text/javascript' src='js/skrollr.min.4.11.2.1.js'></script>
+
+
+
+<script src="js/assets/js/jquery.themepunch.enablelog.js"></script>
+<script src="js/assets/js/jquery.themepunch.revolution.min.js"></script>
+<script src="js/assets/js/jquery.themepunch.tools.min.js"></script>
+<script src="js/assets/js/tp-color-picker.min.js"></script>
+</body>
+</html>
